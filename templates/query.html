@@ -124,12 +124,21 @@ function setTodayDate() {
                         </thead>
                         <tbody>
                             {% for record in results.results %}
+                            {% if '[daily.reward] 检查每日奖励：已领取' in record.content %}
+                            <tr class="bg-success text-white font-weight-bold">
+                                <td>{{ record.content }}</td>
+                                <td>{{ record.from }}</td>
+                                <td>{{ record.channel }}</td>
+                                <td>{{ datetime.fromtimestamp(record.createTime).strftime('%Y-%m-%d %H:%M:%S') }}</td>
+                            </tr>
+                            {% else %}
                             <tr>
                                 <td>{{ record.content }}</td>
                                 <td>{{ record.from }}</td>
                                 <td>{{ record.channel }}</td>
                                 <td>{{ datetime.fromtimestamp(record.createTime).strftime('%Y-%m-%d %H:%M:%S') }}</td>
                             </tr>
+                            {% endif %}
                             {% endfor %}
                         </tbody>
                     </table>
