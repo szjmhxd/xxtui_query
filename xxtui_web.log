@@ -1,0 +1,472 @@
+2025-10-22 14:36:00,149 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-22 14:36:00,168 - xxtui_web - INFO - XXTUIÊý¾ÝÊÕ¼¯Æ÷WebÓ¦ÓÃÆô¶¯
+2025-10-22 14:36:01,080 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.41:5000
+2025-10-22 14:36:01,081 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-22 14:36:01,097 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-22 14:36:02,318 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-22 14:36:02,330 - xxtui_web - INFO - XXTUIÊý¾ÝÊÕ¼¯Æ÷WebÓ¦ÓÃÆô¶¯
+2025-10-22 14:36:02,343 - werkzeug - WARNING -  * Debugger is active!
+2025-10-22 14:36:02,351 - werkzeug - INFO -  * Debugger PIN: 122-055-183
+2025-10-22 14:36:12,400 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:12] "GET / HTTP/1.1" 200 -
+2025-10-22 14:36:12,587 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:12] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 14:36:13,317 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-22 14:36:16,387 - xxtui_web - WARNING - Ã»ÓÐÕÒµ½Êý¾Ý½øÐÐ·ÖÎö
+2025-10-22 14:36:16,407 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:16] "GET /dashboard HTTP/1.1" 200 -
+2025-10-22 14:36:16,478 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:36:18,828 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:18] "GET /?ide_webview_request_time=1761114978468 HTTP/1.1" 200 -
+2025-10-22 14:36:18,937 - xxtui_web - INFO - ¿ªÊ¼ÔöÁ¿¸üÐÂÊý¾Ý...
+2025-10-22 14:36:18,937 - xxtui_web - INFO - ÕýÔÚ»ñÈ¡Êý¾Ý: https://www.xxtui.com/xxtui/history/406cd663b791130b?currPage=1&pageSize=50
+2025-10-22 14:36:19,070 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:19] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 14:36:19,153 - xxtui_web - INFO - ³É¹¦»ñÈ¡µ½ 50 ÌõÊý¾Ý
+2025-10-22 14:36:19,201 - xxtui_web - INFO - µÚ 1 Ò³´¦ÀíÍê³É£¬ÐÂÔö: 50 Ìõ
+2025-10-22 14:36:19,684 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:19] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:36:20,209 - xxtui_web - INFO - ÕýÔÚ»ñÈ¡Êý¾Ý: https://www.xxtui.com/xxtui/history/406cd663b791130b?currPage=2&pageSize=50
+2025-10-22 14:36:20,457 - xxtui_web - INFO - ³É¹¦»ñÈ¡µ½ 6 ÌõÊý¾Ý
+2025-10-22 14:36:20,468 - xxtui_web - INFO - µÚ 2 Ò³´¦ÀíÍê³É£¬ÐÂÔö: 56 Ìõ
+2025-10-22 14:36:20,469 - xxtui_web - INFO - ÔöÁ¿¸üÐÂÍê³É£¬¹²ÐÂÔö 56 Ìõ
+2025-10-22 14:36:20,470 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:20] "[32mGET /run_now HTTP/1.1[0m" 302 -
+2025-10-22 14:36:20,522 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:20] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-10-22 14:36:20,589 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:20] "GET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-10-22 14:36:20,590 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:20] "GET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-10-22 14:36:20,626 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:20] "GET /dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-10-22 14:36:20,714 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:20] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-10-22 14:36:38,125 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:38] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-10-22 14:36:38,308 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:38] "GET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-10-22 14:36:38,448 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:38] "GET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-10-22 14:36:38,484 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:38] "GET /dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-10-22 14:36:38,808 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:36:38] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:38:03,875 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:38:03,876 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:38:03,876 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:38:03,934 - werkzeug - INFO -  * Detected change in 'D:\\environment\\pyenv\\pyenv-win\\versions\\3.10.0\\Lib\\site-packages\\jinja2\\defaults.py', reloading
+2025-10-22 14:38:03,936 - werkzeug - INFO -  * Detected change in 'D:\\environment\\pyenv\\pyenv-win\\versions\\3.10.0\\Lib\\site-packages\\jinja2\\utils.py', reloading
+2025-10-22 14:38:03,945 - werkzeug - INFO -  * Detected change in 'D:\\environment\\pyenv\\pyenv-win\\versions\\3.10.0\\Lib\\site-packages\\jinja2\\tests.py', reloading
+2025-10-22 14:38:03,968 - werkzeug - INFO -  * Detected change in 'D:\\environment\\pyenv\\pyenv-win\\versions\\3.10.0\\Lib\\site-packages\\jinja2\\filters.py', reloading
+2025-10-22 14:38:03,972 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:38:03,976 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:38:04,096 - werkzeug - INFO -  * Detected change in 'D:\\environment\\pyenv\\pyenv-win\\versions\\3.10.0\\Lib\\site-packages\\jinja2\\runtime.py', reloading
+2025-10-22 14:38:04,113 - werkzeug - INFO -  * Detected change in 'D:\\environment\\pyenv\\pyenv-win\\versions\\3.10.0\\Lib\\site-packages\\jinja2\\async_utils.py', reloading
+2025-10-22 14:38:04,143 - werkzeug - INFO -  * Detected change in 'D:\\environment\\pyenv\\pyenv-win\\versions\\3.10.0\\Lib\\site-packages\\jinja2\\nodes.py', reloading
+2025-10-22 14:38:04,904 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-22 14:38:06,194 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-22 14:38:06,206 - xxtui_web - INFO - XXTUIÊý¾ÝÊÕ¼¯Æ÷WebÓ¦ÓÃÆô¶¯
+2025-10-22 14:38:06,218 - werkzeug - WARNING -  * Debugger is active!
+2025-10-22 14:38:06,226 - werkzeug - INFO -  * Debugger PIN: 122-055-183
+2025-10-22 14:38:15,361 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:38:15] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-10-22 14:38:15,613 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:38:15] "GET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-10-22 14:38:15,689 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:38:15] "GET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-10-22 14:38:15,704 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:38:15] "GET /dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-10-22 14:38:16,032 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:38:16] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:38:24,390 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:38:24] "GET /?ide_webview_request_time=1761115104384 HTTP/1.1" 200 -
+2025-10-22 14:38:24,707 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:38:24] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 14:38:24,972 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:38:24] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:38:26,249 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:38:26] "[35m[1mGET /dashboard HTTP/1.1[0m" 500 -
+2025-10-22 14:38:26,576 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:38:26] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:38:26,576 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:38:26] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2025-10-22 14:38:26,824 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:38:26] "[36mGET /dashboard?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-10-22 14:38:26,901 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:38:26] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:38:27,464 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\xxtui_data_collector.py', reloading
+2025-10-22 14:38:27,618 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-22 14:38:28,926 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-22 14:38:28,939 - xxtui_web - INFO - XXTUIÊý¾ÝÊÕ¼¯Æ÷WebÓ¦ÓÃÆô¶¯
+2025-10-22 14:38:28,955 - werkzeug - WARNING -  * Debugger is active!
+2025-10-22 14:38:28,965 - werkzeug - INFO -  * Debugger PIN: 122-055-183
+2025-10-22 14:39:13,248 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:39:13,249 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:39:13,249 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:39:13,353 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:39:13,354 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:39:13,355 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:39:13,704 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-22 14:39:15,261 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-22 14:39:15,278 - xxtui_web - INFO - XXTUIÊý¾ÝÊÕ¼¯Æ÷WebÓ¦ÓÃÆô¶¯
+2025-10-22 14:39:15,296 - werkzeug - WARNING -  * Debugger is active!
+2025-10-22 14:39:15,306 - werkzeug - INFO -  * Debugger PIN: 122-055-183
+2025-10-22 14:39:29,479 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:39:29] "GET /dashboard HTTP/1.1" 200 -
+2025-10-22 14:39:29,562 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:39:29] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 14:39:30,019 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:39:30] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:39:39,696 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:39:39] "GET /api/task/status HTTP/1.1" 200 -
+2025-10-22 14:39:50,006 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:39:50] "GET /api/task/status HTTP/1.1" 200 -
+2025-10-22 14:39:59,693 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:39:59] "GET /api/task/status HTTP/1.1" 200 -
+2025-10-22 14:40:05,085 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:05] "GET /dashboard HTTP/1.1" 200 -
+2025-10-22 14:40:05,333 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:05] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 14:40:05,676 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:05] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:40:09,128 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:09] "GET /dashboard?ide_webview_request_time=1761115208812 HTTP/1.1" 200 -
+2025-10-22 14:40:09,389 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:40:09,442 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:09] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:40:19,760 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:19] "GET /api/task/status HTTP/1.1" 200 -
+2025-10-22 14:40:22,673 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:22] "GET /dashboard HTTP/1.1" 200 -
+2025-10-22 14:40:22,989 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:40:23,252 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:23] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:40:24,062 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:24] "GET /query HTTP/1.1" 200 -
+2025-10-22 14:40:24,388 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:24] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:40:24,636 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:24] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:40:40,106 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:40] "GET / HTTP/1.1" 200 -
+2025-10-22 14:40:40,426 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:40] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:40:40,690 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:40] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:40:41,531 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:41] "GET /task_config HTTP/1.1" 200 -
+2025-10-22 14:40:41,857 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:40:42,103 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:42] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:40:52,817 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:52] "GET /query HTTP/1.1" 200 -
+2025-10-22 14:40:53,132 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:53] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:40:53,395 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:40:53] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:43:02,966 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:43:02,966 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:43:02,967 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:43:03,072 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:43:03,073 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:43:03,074 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:43:04,028 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-22 14:43:05,806 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-22 14:43:05,823 - xxtui_web - INFO - XXTUIÊý¾ÝÊÕ¼¯Æ÷WebÓ¦ÓÃÆô¶¯
+2025-10-22 14:43:05,839 - werkzeug - WARNING -  * Debugger is active!
+2025-10-22 14:43:05,848 - werkzeug - INFO -  * Debugger PIN: 122-055-183
+2025-10-22 14:43:23,558 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:43:23,559 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:43:23,659 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:43:23,660 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 14:43:24,428 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-22 14:43:26,027 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-22 14:43:26,040 - xxtui_web - INFO - XXTUIÊý¾ÝÊÕ¼¯Æ÷WebÓ¦ÓÃÆô¶¯
+2025-10-22 14:43:26,052 - werkzeug - WARNING -  * Debugger is active!
+2025-10-22 14:43:26,060 - werkzeug - INFO -  * Debugger PIN: 122-055-183
+2025-10-22 14:43:34,966 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:43:34] "GET / HTTP/1.1" 200 -
+2025-10-22 14:43:35,288 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:43:35] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 14:43:35,326 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:43:35] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:43:42,274 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:43:42] "GET /query HTTP/1.1" 200 -
+2025-10-22 14:43:42,525 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:43:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:43:42,586 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:43:42] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:43:45,593 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:43:45] "GET /query?ide_webview_request_time=1761115425589 HTTP/1.1" 200 -
+2025-10-22 14:43:45,909 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:43:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:43:46,171 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:43:46] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:44:03,419 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:03] "GET /query?ide_webview_request_time=1761115425589 HTTP/1.1" 200 -
+2025-10-22 14:44:03,733 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:03] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 14:44:04,085 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:04] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:44:11,842 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:11] "GET /query?ide_webview_request_time=1761115425589 HTTP/1.1" 200 -
+2025-10-22 14:44:12,089 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:12] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 14:44:12,243 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:12] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:44:19,982 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-22 14:44:19,995 - xxtui_web - INFO - XXTUIÊý¾ÝÊÕ¼¯Æ÷WebÓ¦ÓÃÆô¶¯
+2025-10-22 14:44:20,864 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.41:5000
+2025-10-22 14:44:20,865 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-22 14:44:20,874 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-22 14:44:22,105 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-22 14:44:22,117 - xxtui_web - INFO - XXTUIÊý¾ÝÊÕ¼¯Æ÷WebÓ¦ÓÃÆô¶¯
+2025-10-22 14:44:22,131 - werkzeug - WARNING -  * Debugger is active!
+2025-10-22 14:44:22,143 - werkzeug - INFO -  * Debugger PIN: 122-055-183
+2025-10-22 14:44:23,388 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:23] "GET /query?ide_webview_request_time=1761115425589 HTTP/1.1" 200 -
+2025-10-22 14:44:23,668 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:23] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 14:44:23,789 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:23] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:44:24,788 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:24] "GET / HTTP/1.1" 200 -
+2025-10-22 14:44:25,034 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:25] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:44:25,112 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:25] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:44:26,747 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:26] "GET /dashboard HTTP/1.1" 200 -
+2025-10-22 14:44:27,075 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:44:27,340 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:27] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:44:28,965 - xxtui_web - INFO - ¿ªÊ¼ÔöÁ¿¸üÐÂÊý¾Ý...
+2025-10-22 14:44:28,965 - xxtui_web - INFO - ÕýÔÚ»ñÈ¡Êý¾Ý: https://www.xxtui.com/xxtui/history/406cd663b791130b?currPage=1&pageSize=50
+2025-10-22 14:44:29,130 - xxtui_web - INFO - ³É¹¦»ñÈ¡µ½ 50 ÌõÊý¾Ý
+2025-10-22 14:44:29,166 - xxtui_web - INFO - µÚ 1 Ò³´¦ÀíÍê³É£¬ÐÂÔö: 0 Ìõ
+2025-10-22 14:44:30,176 - xxtui_web - INFO - ÕýÔÚ»ñÈ¡Êý¾Ý: https://www.xxtui.com/xxtui/history/406cd663b791130b?currPage=2&pageSize=50
+2025-10-22 14:44:30,426 - xxtui_web - INFO - ³É¹¦»ñÈ¡µ½ 6 ÌõÊý¾Ý
+2025-10-22 14:44:30,434 - xxtui_web - INFO - µÚ 2 Ò³´¦ÀíÍê³É£¬ÐÂÔö: 0 Ìõ
+2025-10-22 14:44:30,434 - xxtui_web - INFO - ÔöÁ¿¸üÐÂÍê³É£¬¹²ÐÂÔö 0 Ìõ
+2025-10-22 14:44:30,435 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:30] "[32mGET /run_now HTTP/1.1[0m" 302 -
+2025-10-22 14:44:30,761 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:30] "GET /dashboard HTTP/1.1" 200 -
+2025-10-22 14:44:31,005 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:31] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:44:31,082 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:31] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:44:35,818 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:35] "GET /query HTTP/1.1" 200 -
+2025-10-22 14:44:36,141 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:44:36,389 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:36] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:44:45,974 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:45] "GET /query?ide_webview_request_time=1761115485968 HTTP/1.1" 200 -
+2025-10-22 14:44:46,294 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:46] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:44:46,558 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:46] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:44:56,098 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:56] "GET / HTTP/1.1" 200 -
+2025-10-22 14:44:56,197 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:56] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 14:44:57,372 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:57] "GET /query HTTP/1.1" 200 -
+2025-10-22 14:44:57,458 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:44:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:45:02,357 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:45:02] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:45:02,364 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:45:02] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 14:45:05,196 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:45:05] "GET /query HTTP/1.1" 200 -
+2025-10-22 14:45:05,279 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:45:05] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 14:45:05,285 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:45:05] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 14:45:05,918 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:45:05] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-22 14:46:01,514 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:46:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-22 14:46:07,267 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:46:07] "GET / HTTP/1.1" 200 -
+2025-10-22 14:46:07,440 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:46:07] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:46:10,036 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:46:10] "GET /dashboard HTTP/1.1" 200 -
+2025-10-22 14:46:10,147 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:46:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:46:20,263 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:46:20] "GET /api/task/status HTTP/1.1" 200 -
+2025-10-22 14:46:23,743 - werkzeug - INFO -  * Detected change in 'D:\\environment\\pyenv\\pyenv-win\\versions\\3.10.0\\Lib\\site-packages\\jinja2\\loaders.py', reloading
+2025-10-22 14:46:23,777 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:46:23] "[35m[1mGET /query HTTP/1.1[0m" 500 -
+2025-10-22 14:46:24,139 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:46:24] "GET /query?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-10-22 14:46:24,144 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:46:24] "GET /query?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-10-22 14:46:24,340 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:46:24] "GET /query?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-10-22 14:46:24,504 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:46:24] "[36mGET /query?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-10-22 14:46:24,833 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-22 14:46:26,754 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-22 14:46:26,776 - xxtui_web - INFO - XXTUIÊý¾ÝÊÕ¼¯Æ÷WebÓ¦ÓÃÆô¶¯
+2025-10-22 14:46:26,798 - werkzeug - WARNING -  * Debugger is active!
+2025-10-22 14:46:26,813 - werkzeug - INFO -  * Debugger PIN: 122-055-183
+2025-10-22 14:46:39,910 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:46:39] "GET /query HTTP/1.1" 200 -
+2025-10-22 14:46:40,059 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:46:40] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 14:48:36,065 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-22 14:48:36,077 - xxtui_web - INFO - XXTUIÊý¾ÝÊÕ¼¯Æ÷WebÓ¦ÓÃÆô¶¯
+2025-10-22 14:48:36,962 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.41:5000
+2025-10-22 14:48:36,963 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-10-22 14:48:36,971 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-22 14:48:38,187 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-22 14:48:38,200 - xxtui_web - INFO - XXTUIÊý¾ÝÊÕ¼¯Æ÷WebÓ¦ÓÃÆô¶¯
+2025-10-22 14:48:38,213 - werkzeug - WARNING -  * Debugger is active!
+2025-10-22 14:48:38,222 - werkzeug - INFO -  * Debugger PIN: 122-055-183
+2025-10-22 14:48:51,757 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:48:51] "GET /query?ide_webview_request_time=1761115731417 HTTP/1.1" 200 -
+2025-10-22 14:48:52,057 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:48:52] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 14:48:52,080 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:48:52] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:50:07,276 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:50:07] "GET /query HTTP/1.1" 200 -
+2025-10-22 14:50:07,343 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:50:07] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 14:50:09,104 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:50:09] "GET /query HTTP/1.1" 200 -
+2025-10-22 14:50:09,168 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:50:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:50:28,904 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:50:28] "GET /query HTTP/1.1" 200 -
+2025-10-22 14:50:28,964 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:50:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:50:33,679 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:50:33] "GET /query?ide_webview_request_time=1761115833360 HTTP/1.1" 200 -
+2025-10-22 14:50:33,929 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:50:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:50:34,006 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:50:34] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:50:34,344 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:50:34] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:50:34,402 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:50:34] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:50:45,315 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:50:45] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:50:45,370 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:50:45] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:51:57,498 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:51:57] "GET /query?ide_webview_request_time=1761115917165 HTTP/1.1" 200 -
+2025-10-22 14:51:57,750 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:51:57] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:51:57,811 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:51:57] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 14:53:39,060 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:53:39] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:53:39,117 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:53:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:53:42,890 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:53:42] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:53:42,942 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:53:42] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:54:05,495 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:05] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:54:05,551 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:05] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:54:12,731 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:12] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:54:12,783 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:12] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:54:17,898 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:17] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:54:17,920 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:17] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 14:54:20,042 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:20] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:54:20,091 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:20] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 14:54:20,117 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:54:23,514 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:23] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:54:23,595 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:23] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:54:23,608 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:23] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 14:54:28,933 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:28] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:54:28,987 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 14:54:29,010 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:54:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:56:06,070 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:06] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:56:06,113 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:06] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 14:56:06,139 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:06] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:56:09,740 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:09] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:56:09,784 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:09] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 14:56:09,807 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:56:13,778 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:13] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:56:13,820 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:13] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 14:56:13,847 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:56:18,610 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:18] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:56:18,652 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:18] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 14:56:18,675 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:56:39,266 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:39] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:56:39,312 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:39] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 14:56:39,332 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:56:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:58:30,228 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:58:30] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:58:30,294 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:58:30] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 14:58:30,313 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:58:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:59:33,464 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:59:33] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:59:33,508 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:59:33] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 14:59:33,537 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:59:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 14:59:50,824 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:59:50] "POST /query HTTP/1.1" 200 -
+2025-10-22 14:59:50,863 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:59:50] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 14:59:50,882 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 14:59:50] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:00:15,828 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:15] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:00:15,867 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:15] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:00:15,890 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:00:18,723 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:18] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:00:18,763 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:18] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:00:18,785 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:18] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:00:19,546 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:19] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:00:19,589 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:19] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:00:19,617 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:19] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:00:20,024 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:20] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:00:20,066 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:20] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:00:20,086 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:00:20,299 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:20] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:00:20,341 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:20] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:00:20,362 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:00:20,512 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:20] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:00:20,572 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:20] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:00:20,601 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:00:20,705 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:20] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:00:20,787 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:20] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:00:20,818 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:00:28,043 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:28] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:00:28,083 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:00:28,106 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:00:29,097 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:29] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:00:29,144 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:29] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:00:29,178 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:29] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:00:33,617 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:33] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:00:33,659 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:33] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:00:33,687 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:33] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:00:50,468 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:50] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:00:50,507 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:50] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:00:50,527 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:00:50] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:01:08,366 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:08] "GET /task_config HTTP/1.1" 200 -
+2025-10-22 15:01:08,436 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:08] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:01:08,449 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:08] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:01:10,033 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:10] "GET / HTTP/1.1" 200 -
+2025-10-22 15:01:10,120 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:10] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:01:10,159 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:10] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:01:13,163 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:13] "GET / HTTP/1.1" 200 -
+2025-10-22 15:01:13,228 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:13] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:01:13,250 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:13] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:01:16,423 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:16] "GET /dashboard HTTP/1.1" 200 -
+2025-10-22 15:01:16,501 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:16] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:01:16,535 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:01:21,146 - xxtui_web - INFO - ¿ªÊ¼ÔöÁ¿¸üÐÂÊý¾Ý...
+2025-10-22 15:01:21,146 - xxtui_web - INFO - ÕýÔÚ»ñÈ¡Êý¾Ý: https://www.xxtui.com/xxtui/history/406cd663b791130b?currPage=1&pageSize=50
+2025-10-22 15:01:21,321 - xxtui_web - INFO - ³É¹¦»ñÈ¡µ½ 50 ÌõÊý¾Ý
+2025-10-22 15:01:21,364 - xxtui_web - INFO - µÚ 1 Ò³´¦ÀíÍê³É£¬ÐÂÔö: 9 Ìõ
+2025-10-22 15:01:22,374 - xxtui_web - INFO - ÕýÔÚ»ñÈ¡Êý¾Ý: https://www.xxtui.com/xxtui/history/406cd663b791130b?currPage=2&pageSize=50
+2025-10-22 15:01:22,640 - xxtui_web - INFO - ³É¹¦»ñÈ¡µ½ 15 ÌõÊý¾Ý
+2025-10-22 15:01:22,653 - xxtui_web - INFO - µÚ 2 Ò³´¦ÀíÍê³É£¬ÐÂÔö: 9 Ìõ
+2025-10-22 15:01:22,653 - xxtui_web - INFO - ÔöÁ¿¸üÐÂÍê³É£¬¹²ÐÂÔö 9 Ìõ
+2025-10-22 15:01:22,654 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:22] "[32mGET /run_now HTTP/1.1[0m" 302 -
+2025-10-22 15:01:22,670 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:22] "GET /dashboard HTTP/1.1" 200 -
+2025-10-22 15:01:22,738 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:22] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:01:22,748 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:01:33,209 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:33] "GET /api/task/status HTTP/1.1" 200 -
+2025-10-22 15:01:43,196 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:43] "GET /api/task/status HTTP/1.1" 200 -
+2025-10-22 15:01:53,018 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:53] "GET /api/task/status HTTP/1.1" 200 -
+2025-10-22 15:01:54,466 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:54] "GET /dashboard HTTP/1.1" 200 -
+2025-10-22 15:01:54,542 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:54] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:01:54,553 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:54] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:01:55,947 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:55] "GET /task_config HTTP/1.1" 200 -
+2025-10-22 15:01:56,005 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:56] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:01:56,041 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:01:56] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:02:08,234 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:08] "[35m[1mPOST /task_config HTTP/1.1[0m" 500 -
+2025-10-22 15:02:08,273 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:08] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:02:08,299 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:08] "GET /task_config?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-10-22 15:02:08,303 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:08] "GET /task_config?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-10-22 15:02:08,325 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:08] "GET /task_config?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-10-22 15:02:08,433 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:08] "[36mGET /task_config?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-10-22 15:02:30,771 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:30] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:02:32,028 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:32] "GET /query HTTP/1.1" 200 -
+2025-10-22 15:02:32,097 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:32] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:02:32,130 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:32] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:02:34,502 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:34] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:02:34,545 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:34] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:02:34,576 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:34] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:02:39,664 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:39] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:02:39,708 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:39] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:02:39,735 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:39] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:02:42,445 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 15:02:42,446 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 15:02:42,446 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 15:02:42,556 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 15:02:42,557 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 15:02:42,558 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 15:02:42,894 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-22 15:02:44,265 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-22 15:02:44,279 - xxtui_web - INFO - XXTUIÊý¾ÝÊÕ¼¯Æ÷WebÓ¦ÓÃÆô¶¯
+2025-10-22 15:02:44,292 - werkzeug - WARNING -  * Debugger is active!
+2025-10-22 15:02:44,300 - werkzeug - INFO -  * Debugger PIN: 122-055-183
+2025-10-22 15:02:52,862 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:52] "GET /query?ide_webview_request_time=1761115917165 HTTP/1.1" 200 -
+2025-10-22 15:02:52,938 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:52] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 15:02:53,308 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:02:53] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 15:03:41,089 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:03:41] "GET /query?ide_webview_request_time=1761115917165 HTTP/1.1" 200 -
+2025-10-22 15:03:41,426 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:03:41] "GET /query?ide_webview_request_time=1761115917165 HTTP/1.1" 200 -
+2025-10-22 15:03:41,689 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:03:41] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:03:41,748 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:03:41] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 15:05:38,340 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:05:38] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:05:38,383 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:05:38] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:05:38,410 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:05:38] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 15:05:55,328 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:05:55] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:05:55,376 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:05:55] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:05:55,403 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:05:55] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:05:58,975 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:05:58] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:05:59,015 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:05:59] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:05:59,067 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:05:59] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:06:19,283 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 15:06:19,285 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 15:06:19,286 - werkzeug - INFO -  * Detected change in 'E:\\test\\python\\xxtui\\²é¿´\\app.py', reloading
+2025-10-22 15:06:20,012 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2025-10-22 15:06:21,314 - apscheduler.scheduler - INFO - Scheduler started
+2025-10-22 15:06:21,326 - xxtui_web - INFO - XXTUIÊý¾ÝÊÕ¼¯Æ÷WebÓ¦ÓÃÆô¶¯
+2025-10-22 15:06:21,339 - werkzeug - WARNING -  * Debugger is active!
+2025-10-22 15:06:21,348 - werkzeug - INFO -  * Debugger PIN: 122-055-183
+2025-10-22 15:06:27,845 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:06:27] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:06:27,888 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:06:27] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:06:28,066 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:06:28] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 15:07:50,246 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:07:50] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:07:50,287 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:07:50] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:07:50,313 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:07:50] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:07:51,655 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:07:51] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:07:51,697 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:07:51] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:07:51,718 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:07:51] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:07:55,884 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:07:55] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:07:55,925 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:07:55] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:07:55,950 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:07:55] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 15:07:56,515 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:07:56] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-10-22 15:08:20,056 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:20] "GET /query HTTP/1.1" 200 -
+2025-10-22 15:08:20,112 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:20] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:08:20,147 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:20] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:08:21,974 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:21] "GET /dashboard HTTP/1.1" 200 -
+2025-10-22 15:08:22,053 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:22] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:08:22,088 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:22] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:08:25,454 - xxtui_web - INFO - ¿ªÊ¼ÔöÁ¿¸üÐÂÊý¾Ý...
+2025-10-22 15:08:25,455 - xxtui_web - INFO - ÕýÔÚ»ñÈ¡Êý¾Ý: https://www.xxtui.com/xxtui/history/406cd663b791130b?currPage=1&pageSize=50
+2025-10-22 15:08:25,620 - xxtui_web - INFO - ³É¹¦»ñÈ¡µ½ 50 ÌõÊý¾Ý
+2025-10-22 15:08:25,655 - xxtui_web - INFO - µÚ 1 Ò³´¦ÀíÍê³É£¬ÐÂÔö: 0 Ìõ
+2025-10-22 15:08:26,657 - xxtui_web - INFO - ÕýÔÚ»ñÈ¡Êý¾Ý: https://www.xxtui.com/xxtui/history/406cd663b791130b?currPage=2&pageSize=50
+2025-10-22 15:08:26,914 - xxtui_web - INFO - ³É¹¦»ñÈ¡µ½ 15 ÌõÊý¾Ý
+2025-10-22 15:08:26,926 - xxtui_web - INFO - µÚ 2 Ò³´¦ÀíÍê³É£¬ÐÂÔö: 0 Ìõ
+2025-10-22 15:08:26,927 - xxtui_web - INFO - ÔöÁ¿¸üÐÂÍê³É£¬¹²ÐÂÔö 0 Ìõ
+2025-10-22 15:08:26,928 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:26] "[32mGET /run_now HTTP/1.1[0m" 302 -
+2025-10-22 15:08:26,943 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:26] "GET /dashboard HTTP/1.1" 200 -
+2025-10-22 15:08:26,995 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:26] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:08:27,028 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:27] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:08:28,893 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:28] "GET /query HTTP/1.1" 200 -
+2025-10-22 15:08:28,949 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:28] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:08:28,986 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:28] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:08:30,424 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:30] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:08:30,473 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:30] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:08:30,503 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:08:30] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:09:57,583 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:09:57] "[35m[1mGET /query?ide_webview_request_time=1761115917165 HTTP/1.1[0m" 500 -
+2025-10-22 15:09:57,815 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:09:57] "GET /query?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-10-22 15:09:57,908 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:09:57] "GET /query?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-10-22 15:09:57,945 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:09:57] "GET /query?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-10-22 15:09:58,286 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:09:58] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 15:10:04,758 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:10:04] "[35m[1mPOST /query HTTP/1.1[0m" 500 -
+2025-10-22 15:10:04,798 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:10:04] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:10:04,837 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:10:04] "GET /query?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2025-10-22 15:10:04,839 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:10:04] "GET /query?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2025-10-22 15:10:04,911 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:10:04] "GET /query?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2025-10-22 15:10:05,020 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:10:05] "[36mGET /query?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2025-10-22 15:11:09,764 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:11:09] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:11:09,817 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:11:09] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:11:09,852 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:11:09] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:11:15,959 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:11:15] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:11:16,001 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:11:16] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:11:16,032 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:11:16] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:11:36,536 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:11:36] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:11:36,584 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:11:36] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:11:36,608 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:11:36] "[36mGET /static/style.css HTTP/1.1[0m" 304 -
+2025-10-22 15:12:18,273 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:12:18] "GET /query?ide_webview_request_time=1761115917165 HTTP/1.1" 200 -
+2025-10-22 15:12:18,283 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:12:18] "GET /static/style.css HTTP/1.1" 200 -
+2025-10-22 15:12:20,302 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:12:20] "[33mGET /@vite/client HTTP/1.1[0m" 404 -
+2025-10-22 15:13:14,997 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:13:14] "POST /query HTTP/1.1" 200 -
+2025-10-22 15:13:15,039 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:13:15] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-10-22 15:13:15,074 - werkzeug - INFO - 127.0.0.1 - - [22/Oct/2025 15:13:15] "[36mGET /static/style.css HTTP/1.1[0m" 304 -

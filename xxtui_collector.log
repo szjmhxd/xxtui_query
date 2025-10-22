@@ -1,0 +1,67 @@
+2025-10-22 14:13:10,953 - xxtui_collector - INFO - 使用SQLite存储，数据库文件: xxtui_data.db
+2025-10-22 14:13:14,057 - xxtui_collector - INFO - 开始增量更新数据...
+2025-10-22 14:13:14,057 - xxtui_collector - INFO - 正在获取数据: https://www.xxtui.com/xxtui/history/406cd663b791130b?currPage=1&pageSize=50
+2025-10-22 14:13:14,295 - xxtui_collector - INFO - 成功获取到 50 条数据
+2025-10-22 14:13:14,297 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,297 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,297 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,298 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,298 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,298 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,299 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,299 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,299 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,300 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,300 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,301 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,301 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,301 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,302 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,302 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,302 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,302 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,303 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,303 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,303 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,304 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,304 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,304 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,305 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,305 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,305 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,306 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,306 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,306 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,307 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,307 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,307 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,308 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,308 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,308 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,309 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,309 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,310 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,310 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,311 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,311 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,312 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,312 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,312 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,313 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,313 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,313 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,314 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,314 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:14,315 - xxtui_collector - INFO - 第 1 页处理完成，新增: 0, 更新: 0
+2025-10-22 14:13:15,322 - xxtui_collector - INFO - 正在获取数据: https://www.xxtui.com/xxtui/history/406cd663b791130b?currPage=2&pageSize=50
+2025-10-22 14:13:15,607 - xxtui_collector - INFO - 成功获取到 6 条数据
+2025-10-22 14:13:15,608 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:15,608 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:15,608 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:15,609 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:15,609 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:15,609 - xxtui_collector - ERROR - SQLite操作错误: near "from": syntax error
+2025-10-22 14:13:15,609 - xxtui_collector - INFO - 第 2 页处理完成，新增: 0, 更新: 0
+2025-10-22 14:13:15,610 - xxtui_collector - INFO - 增量更新完成，共新增 0 条，更新 0 条
+2025-10-22 14:13:31,152 - xxtui_collector - ERROR - 查询数据时出错: day is out of range for month: 0
+2025-10-22 14:13:34,202 - xxtui_collector - WARNING - 没有找到数据进行分析

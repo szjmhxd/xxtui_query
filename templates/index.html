@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block page_content %}
+<div class="jumbotron">
+    <h1>XXTUI数据收集器</h1>
+    <p class="lead">自动化数据收集、分析和可视化工具</p>
+    <hr class="my-4">
+    <p>本工具可以定时从XXTUI平台获取历史消息数据，支持增量更新，并提供丰富的数据查询和分析功能。</p>
+    <a class="btn btn-primary btn-lg" href="{{ url_for('dashboard') }}" role="button">进入仪表盘</a>
+    <a class="btn btn-secondary btn-lg" href="{{ url_for('task_config') }}" role="button">配置任务</a>
+</div>
+
+<div class="row">
+    <div class="col-md-4">
+        <div class="card border-primary mb-3" style="max-width: 20rem;">
+            <div class="card-header bg-primary text-white">自动化数据收集</div>
+            <div class="card-body">
+                <h4 class="card-title">定时更新</h4>
+                <p class="card-text">设置从指定时间开始，以指定频率自动收集数据，直到找到目标内容。</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card border-success mb-3" style="max-width: 20rem;">
+            <div class="card-header bg-success text-white">数据可视化</div>
+            <div class="card-body">
+                <h4 class="card-title">实时仪表盘</h4>
+                <p class="card-text">通过直观的图表展示数据趋势、内容分布和活动时间统计。</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card border-info mb-3" style="max-width: 20rem;">
+            <div class="card-header bg-info text-white">高级查询</div>
+            <div class="card-body">
+                <h4 class="card-title">多维度筛选</h4>
+                <p class="card-text">支持按时间范围、内容类型、来源等条件进行灵活的数据查询。</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

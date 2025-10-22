@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+
+{% block page_content %}
+<div class="page-header">
+    <h1>任务配置</h1>
+</div>
+
+<div class="card">
+    <div class="card-header bg-primary text-white">
+        <h4 class="card-title">定时更新设置</h4>
+    </div>
+    <div class="card-body">
+        <form method="POST">
+            {{ form.hidden_tag() }}
+            
+            <div class="form-group">
+                {{ form.start_time.label(class="form-control-label") }}
+                {{ form.start_time(class="form-control", placeholder="YYYY-MM-DD HH:MM:SS") }}
+                {% for error in form.start_time.errors %}
+                <div class="alert alert-danger mt-2">{{ error }}</div>
+                {% endfor %}
+            </div>
+            
+            <div class="form-group">
+                {{ form.interval_minutes.label(class="form-control-label") }}
+                {{ form.interval_minutes(class="form-control") }}
+                {% for error in form.interval_minutes.errors %}
+                <div class="alert alert-danger mt-2">{{ error }}</div>
+                {% endfor %}
+            </div>
+            
+            <div class="form-group">
+                {{ form.target_content.label(class="form-control-label") }}
+                {{ form.target_content(class="form-control", placeholder="如 [domain.end]") }}
+                <small class="form-text text-muted">{{ form.target_content.description }}</small>
+                {% for error in form.target_content.errors %}
+                <div class="alert alert-danger mt-2">{{ error }}</div>
+                {% endfor %}
+            </div>
+            
+            {{ form.submit(class="btn btn-primary btn-lg") }}
+        </form>
+    </div>
+</div>
+
+<div class="card mt-4">
+    <div class="card-header bg-secondary text-white">
+        <h4 class="card-title">使用说明</h4>
+    </div>
+    <div class="card-body">
+        <ul class="list-group">
+            <li class="list-group-item">1. 设置任务开始时间，可以是当前时间或未来某个时间</li>
+            <li class="list-group-item">2. 设置更新频率，单位为分钟</li>
+            <li class="list-group-item">3. 可选：设置目标内容，当数据中包含此内容时，任务将自动停止</li>
+            <li class="list-group-item">4. 点击"开始任务"按钮启动定时更新</li>
+            <li class="list-group-item">5. 在仪表盘页面可以查看任务状态和停止任务</li>
+        </ul>
+    </div>
+</div>
+{% endblock %}

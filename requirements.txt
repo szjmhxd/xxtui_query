@@ -1,0 +1,14 @@
+requests
+pymongo
+schedule
+pandas
+python-dateutil
+flask
+flask-sqlalchemy
+flask-bootstrap
+apscheduler
+jquery
+dtale
+plotly
+flask-wtf
+wtforms
